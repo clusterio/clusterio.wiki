@@ -23,6 +23,20 @@ Returns JSON object of slaves connected since last master reboot.
       }
     }
 
+## GET /api/inventory
+
+Returns number of items in Clusterio inventory.
+
+    [
+      {
+        "name":"steel-plate",
+        "count":1594404,
+        "_id":"F5wIdk2J2O5Jfp64"
+      },
+      {"name":"science-pack-2","count":108672,"_id":"HkKc8AFK9INvlxnD"},
+      {"name":"green-wire","count":"36","_id":"HoIHkVMIMSMXlfPW"},
+    ]
+
 ## POST /api/getStats
 
 {slaveID: string, fromTime: Date.now()-86400000, toTime, Date}
