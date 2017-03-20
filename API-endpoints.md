@@ -1,3 +1,5 @@
+All API endpoints are subject to change.
+
 GET /api/slaves
 
 Returns JSON object of slaves connected since last master reboot.
@@ -20,3 +22,21 @@ Returns JSON object of slaves connected since last master reboot.
         "mac":"02:42:51:bd:43:de"
       }
     }
+
+POST /api/getStats
+
+{slaveID: string, fromTime: Date.now()-86400000, toTime, Date}
+
+Returns big hunks of JSON production data between unix timestamps for a specified slave. slaveID is required, fromTime and toTime can be omitted. If omitted, they will default to last 24 hours.
+
+Returns array that looks something like
+
+    [
+      {
+        slaveID: 1231293,
+        data: [
+          {...},
+          {...},
+        ]
+      }
+    ]
