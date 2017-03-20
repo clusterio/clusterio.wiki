@@ -37,9 +37,27 @@ Returns number of items in Clusterio inventory.
       {"name":"green-wire","count":"36","_id":"HoIHkVMIMSMXlfPW"},
     ]
 
+## POST /api/place
+
+Adds items to master inventory.
+
+    {"name":"science-pack-2","count":12}
+
+Returns "success" even if it somehow fails.
+
+## POST /api/remove
+
+Removes items from master inventory
+
+    {"name":"electronic-circuit","count":190}
+
+Returns "failure" if it fails.
+
+Returns request.body on success
+
 ## POST /api/getStats
 
-{slaveID: string, fromTime: Date.now()-86400000, toTime, Date}
+    {slaveID: string, fromTime: Date.now()-86400000, toTime, Date}
 
 Returns big hunks of JSON production data between unix timestamps for a specified slave. slaveID is required, fromTime and toTime can be omitted. If omitted, they will default to last 24 hours.
 
@@ -54,3 +72,13 @@ Returns array that looks something like
         ]
       }
     ]
+
+## POST /api/setSignal
+
+API for sending combinator signals to master
+
+## POST /api/readSignal
+
+API for reading combinator signals from master.
+
+    {"since":UNIXTIMESTAMP}
