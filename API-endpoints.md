@@ -1,6 +1,6 @@
 All API endpoints are subject to change.
 
-GET /api/slaves
+## GET /api/slaves
 
 Returns JSON object of slaves connected since last master reboot.
 
@@ -23,7 +23,7 @@ Returns JSON object of slaves connected since last master reboot.
       }
     }
 
-POST /api/getStats
+## POST /api/getStats
 
 {slaveID: string, fromTime: Date.now()-86400000, toTime, Date}
 
