@@ -1,5 +1,13 @@
 All API endpoints are subject to change.
 
+## POST /api/editSlaveMeta {slaveID: "681845632", password: "???", meta: {}}
+
+Allows you to attach metadata to slaves. Just like slaves, this is a temporary store and will be reset when the server is rebooted but you can get its contents with /api/slaves.
+
+slaveID is expected to be the unique ID of the slave as sepcified in the instanceconfig. You can also get this ID from GET /api/slaves.
+
+To access this endpoint you will also have to post the slaves rcon password. The only way of getting this password is by checking the slaves instanceconfig, this is for security reasons. Upon successful authentication, the meta object provided will be merged with the slaves meta object, new keys taking priority. The merge happens using the [deepmerge](https://www.npmjs.com/package/deepmerge) package, see it for examples and testsets.
+
 ## GET /api/slaves
 
 Returns JSON object of slaves connected since last master reboot.
