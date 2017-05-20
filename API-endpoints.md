@@ -1,6 +1,8 @@
 All API endpoints are subject to change.
 
-## POST /api/editSlaveMeta {slaveID: "681845632", password: "???", meta: {}}
+## POST /api/editSlaveMeta
+
+    {slaveID: "681845632", password: "???", meta: {}}
 
 Allows you to attach metadata to slaves. Just like slaves, this is a temporary store and will be reset when the server is rebooted but you can get its contents with /api/slaves.
 
