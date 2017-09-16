@@ -48,7 +48,7 @@ Returns number of items in Clusterio inventory.
 
 ## GET /api/inventoryAsObject
 
-{"space-science-pack":760,"small-lamp":204,"steel-plate":5256,"plastic-bar":5234563,"copper-plate":22,"radar":70,"lab":42,"sulfuric-acid":2278}
+    {"space-science-pack":760,"small-lamp":204,"steel-plate":5256,"plastic-bar":5234563,"copper-plate":22,"radar":70,"lab":42,"sulfuric-acid":2278}
 
 Returns number of items in Clusterio inventory.
 
