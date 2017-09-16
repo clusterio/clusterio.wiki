@@ -41,6 +41,21 @@ Returns number of items in Clusterio inventory.
       {
         "name":"steel-plate",
         "count":1594404,
+      },
+      {"name":"science-pack-2","count":108672},
+      {"name":"green-wire","count":"36"},
+    ]
+
+## GET /api/inventoryAsObject
+
+{"space-science-pack":760,"small-lamp":204,"steel-plate":5256,"plastic-bar":5234563,"copper-plate":22,"radar":70,"lab":42,"sulfuric-acid":2278}
+
+Returns number of items in Clusterio inventory.
+
+    [
+      {
+        "name":"steel-plate",
+        "count":1594404,
         "_id":"F5wIdk2J2O5Jfp64"
       },
       {"name":"science-pack-2","count":108672,"_id":"HkKc8AFK9INvlxnD"},
